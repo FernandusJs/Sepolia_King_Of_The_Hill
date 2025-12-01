@@ -1,0 +1,13 @@
+.env
+package-lock.json
+node_modules/
+
+# Hardhat Compilation Artifacts
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# Testing/Coverage
+coverage/
+coverage.json
