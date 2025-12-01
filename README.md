@@ -94,6 +94,7 @@ npm run deploy
 ### Contract Address on Sepolia:
 
 > **0x6A266a41e5Cd69f9a53Bc5cb0A731ff3410c60ef**
+> [Link to Etherscan](https://sepolia.etherscan.io/address/0x6a266a41e5cd69f9a53bc5cb0a731ff3410c60ef#code)
 
 ### Viewing Status (Read Contract)
 
